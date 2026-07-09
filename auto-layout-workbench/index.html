@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>自动套版工作台｜本月 AIGC 阶段汇报</title>
+    <link rel="stylesheet" href="../styles.css?v=auto-layout-workbench" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <main class="subpage-main auto-page">
+        <section class="subpage-hero auto-hero">
+          <a class="back-link" href="../index.html#directory">← 返回首页</a>
+          <p class="section-eyebrow">01 / 本月重点项目</p>
+          <h1>自动套版工作台</h1>
+          <p class="workflow-subtitle">从逐图手工套版，到批量任务流转</p>
+          <p>
+            将原本由设计师逐个找图、裁图、校色、替换 PSD 模板和导出的流程，整理为可追踪、可审核、可批量执行的自动化套版工作台。
+          </p>
+          <div class="hero-tags" aria-label="页面标签">
+            <span class="tag">本月重点项目</span>
+            <span class="tag">批量套版</span>
+            <span class="tag">AI 视觉匹配</span>
+            <span class="tag">PSD 自动化</span>
+            <span class="tag">人工审核</span>
+          </div>
+          <a class="auto-primary-action" href="#" aria-label="进入自动化套版工作台">进入自动化套版工作台 <span aria-hidden="true">→</span></a>
+        </section>
+
+        <section class="auto-section" id="why">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">01 / 为什么做</p>
+              <h2>传统套版流程的问题，不是难，而是重复且容易出错</h2>
+              <p class="section-intro">
+                单步不一定复杂，但批量处理时重复操作多，容易出现漏图、错图、命名混乱和导出错误。
+              </p>
+            </div>
+          </div>
+
+          <div class="auto-card-grid is-three" aria-label="为什么做">
+            <article class="auto-info-card">
+              <span>01</span>
+              <h3>逐图操作耗时</h3>
+              <p>设计师需要逐个查找款号图包、筛选角度、裁剪图片并放入 PSD 模板。</p>
+              <div class="auto-chip-list">
+                <span>找图</span>
+                <span>裁图</span>
+                <span>PSD 套版</span>
+              </div>
+            </article>
+            <article class="auto-info-card is-warning">
+              <span>02</span>
+              <h3>校色与替换重复</h3>
+              <p>每个款都要进行校色、换图、智能对象替换和导出，机械步骤多。</p>
+              <div class="auto-chip-list">
+                <span>校色</span>
+                <span>换图</span>
+                <span>导出</span>
+              </div>
+            </article>
+            <article class="auto-info-card is-danger">
+              <span>03</span>
+              <h3>批量状态难追踪</h3>
+              <p>多款号同时处理时，很难清楚知道每个款进行到哪一步、哪里失败、哪里需要返工。</p>
+              <div class="auto-chip-list">
+                <span>任务状态</span>
+                <span>异常处理</span>
+                <span>批量管理</span>
+              </div>
+            </article>
+          </div>
+
+          <p class="auto-note">传统流程的问题不是单步复杂，而是大量重复步骤都依赖人工串联。</p>
+        </section>
+
+        <section class="auto-section" id="compare">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">02 / 传统流程 vs 自动化流程</p>
+              <h2>从设计师逐图处理，到系统批量流转</h2>
+            </div>
+          </div>
+
+          <div class="auto-compare" aria-label="传统流程与自动化流程对比">
+            <article class="auto-flow-card">
+              <div class="auto-flow-head">
+                <span>传统流程</span>
+                <strong>逐图处理</strong>
+              </div>
+              <ol class="auto-flow-list">
+                <li>查找款号图包</li>
+                <li>人工判断使用哪张图</li>
+                <li>逐张裁剪</li>
+                <li class="is-human">人工校色 / 追色</li>
+                <li>打开 PSD 模板</li>
+                <li>逐个替换智能对象</li>
+                <li>导出图片</li>
+                <li class="is-human">人工检查与归档</li>
+              </ol>
+            </article>
+
+            <article class="auto-flow-card is-auto">
+              <div class="auto-flow-head">
+                <span>自动化流程</span>
+                <strong>批量流转</strong>
+              </div>
+              <ol class="auto-flow-list">
+                <li>创建任务</li>
+                <li>绑定模板与款号图库</li>
+                <li>系统匹配原图与模板图</li>
+                <li>自动裁切并标准命名</li>
+                <li class="is-human">人工审核裁图结果</li>
+                <li>自动替换 PSD / PSB 智能对象</li>
+                <li class="is-human">人工审核套版结果</li>
+                <li class="is-output">导出 result.zip</li>
+              </ol>
+            </article>
+          </div>
+
+          <p class="auto-note">自动化流程不是取消设计师，而是让系统处理重复动作，让设计师集中判断结果是否可交付。</p>
+        </section>
+
+        <section class="auto-section" id="workbench">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">03 / 自动化套版工作台介绍</p>
+              <h2>工作台把套版流程变成一个可管理任务</h2>
+              <p class="section-intro">
+                集中管理任务创建、图库匹配、裁图审核、自动套版、套版审核和结果导出，面向批量生产而不是单次图片处理。
+              </p>
+            </div>
+          </div>
+
+          <div class="auto-capability-grid" aria-label="工作台能力">
+            <article class="auto-capability-card">
+              <span>01</span>
+              <h3>任务创建</h3>
+              <p>输入任务名和 SKU，系统绑定模板目录与本地原始图库。</p>
+              <div class="auto-chip-list">
+                <span>任务名</span>
+                <span>SKU</span>
+                <span>模板目录</span>
+              </div>
+            </article>
+            <article class="auto-capability-card">
+              <span>02</span>
+              <h3>图库匹配与裁切</h3>
+              <p>根据裁剪模板、素材命名和 AI 视觉模型，匹配对应原图并生成标准裁切图。</p>
+              <div class="auto-chip-list">
+                <span>裁剪模板</span>
+                <span>AI 视觉匹配</span>
+                <span>标准裁切</span>
+              </div>
+            </article>
+            <article class="auto-capability-card is-human">
+              <span>03</span>
+              <h3>裁图审核</h3>
+              <p>把模板图和裁切结果并排展示，人工确认通过、退回重裁或导出人工处理包。</p>
+              <div class="auto-chip-list">
+                <span>人工审核</span>
+                <span>重裁</span>
+                <span>异常处理</span>
+              </div>
+            </article>
+            <article class="auto-capability-card">
+              <span>04</span>
+              <h3>PSD / PSB 自动套版</h3>
+              <p>将审核后的裁切图替换进 PSD / PSB 智能对象，并导出套版结果。</p>
+              <div class="auto-chip-list">
+                <span>智能对象</span>
+                <span>自动替换</span>
+                <span>画板导出</span>
+              </div>
+            </article>
+            <article class="auto-capability-card is-output">
+              <span>05</span>
+              <h3>套版审核与导出</h3>
+              <p>检查替换、导出、缺图和错误记录，审核通过后生成最终图包和 result.zip。</p>
+              <div class="auto-chip-list">
+                <span>套版审核</span>
+                <span>result.zip</span>
+                <span>最终交付</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="auto-workbench-cta">
+            <div>
+              <h3>进入自动化套版工作台</h3>
+              <p>用于查看任务、创建任务、审核裁图、审核套版并导出结果。</p>
+            </div>
+            <a class="auto-primary-action" href="#" aria-label="进入自动化套版工作台">进入自动化套版工作台 <span aria-hidden="true">→</span></a>
+          </div>
+        </section>
+
+        <section class="auto-section" id="efficiency">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">04 / 人效提升逻辑</p>
+              <h2>人效提升来自“批量处理 + 异常审核”</h2>
+              <p class="section-intro">
+                该工具的人效提升不是来自完全无人化，而是把重复生产步骤交给系统，把人工精力集中在校色标准、异常判断和最终质量控制上。
+              </p>
+            </div>
+          </div>
+
+          <div class="auto-card-grid is-five" aria-label="人效提升逻辑">
+            <article class="auto-info-card">
+              <span>01</span>
+              <h3>从逐图处理到批量任务</h3>
+              <p>原来每张图都要人工操作，现在按任务和款号批量处理。</p>
+              <div class="auto-chip-list">
+                <span>批量处理</span>
+                <span>任务流</span>
+              </div>
+            </article>
+            <article class="auto-info-card">
+              <span>02</span>
+              <h3>从人工找图到规则匹配</h3>
+              <p>通过命名规则、裁剪模板和 AI 视觉模型辅助匹配图片角色。</p>
+              <div class="auto-chip-list">
+                <span>命名规则</span>
+                <span>模板匹配</span>
+                <span>AI 判断</span>
+              </div>
+            </article>
+            <article class="auto-info-card">
+              <span>03</span>
+              <h3>从手工套版到自动替换</h3>
+              <p>减少打开 PSD、替换智能对象、导出画板的重复操作。</p>
+              <div class="auto-chip-list">
+                <span>PSD 自动化</span>
+                <span>智能对象</span>
+              </div>
+            </article>
+            <article class="auto-info-card is-warning">
+              <span>04</span>
+              <h3>从最后检查到过程拦截</h3>
+              <p>在裁图审核和套版审核两个关键节点提前发现问题。</p>
+              <div class="auto-chip-list">
+                <span>裁图审核</span>
+                <span>套版审核</span>
+                <span>异常拦截</span>
+              </div>
+            </article>
+            <article class="auto-info-card is-output">
+              <span>05</span>
+              <h3>从散乱文件到统一产物</h3>
+              <p>输出标准裁切包、套版图包、人工处理包和最终 result.zip。</p>
+              <div class="auto-chip-list">
+                <span>标准产物</span>
+                <span>统一导出</span>
+              </div>
+            </article>
+          </div>
+
+          <p class="auto-note">人效提升的关键不是“完全无人化”，而是把重复生产交给系统，把人工精力集中在审核、异常处理和质量判断上。</p>
+        </section>
+
+        <section class="auto-section auto-final-section" id="rules">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">05 / 配套机制</p>
+              <h2>自动化套版不是单个工具，需要配套规则支撑</h2>
+              <p class="section-intro">
+                自动化套版能否稳定运行，不只取决于工具本身，还取决于校色机制、素材命名、裁剪模板、PSD 图层命名和人工审核机制是否标准化。
+              </p>
+            </div>
+          </div>
+
+          <div class="auto-rule-grid" aria-label="配套机制">
+            <article class="auto-rule-card">
+              <span>机制 1</span>
+              <h3>校色机制</h3>
+              <p>每个款先由设计师基于实物完成一张标准校色图，其余同款图片使用像素蛋糕追色功能进行批量追色。</p>
+              <strong>人工负责定标准，工具负责批量追色。</strong>
+              <div class="auto-chip-list">
+                <span>实物校色</span>
+                <span>标准参考图</span>
+                <span>像素蛋糕追色</span>
+                <span>色彩一致性</span>
+              </div>
+            </article>
+            <article class="auto-rule-card is-core">
+              <span>机制 2</span>
+              <h3>自动化命名机制</h3>
+              <p>工作台依赖“命名规则 + AI 视觉模型”的双重机制，素材名称需要与裁剪模板、PSD 替换图层和输出命名保持一致。</p>
+              <strong>数据部的自动化命名项目，是自动化套版稳定运行的基础建设。</strong>
+              <div class="auto-chip-list">
+                <span>素材命名</span>
+                <span>裁剪模板</span>
+                <span>PSD 图层</span>
+                <span>AI 视觉匹配</span>
+              </div>
+            </article>
+            <article class="auto-rule-card">
+              <span>机制 3</span>
+              <h3>模板与图层规范</h3>
+              <p>裁剪模板、PSD / PSB 智能对象、替换图层和输出文件夹需要保持统一命名逻辑。</p>
+              <strong>统一命名，才能避免匹配错误或导出失败。</strong>
+              <div class="auto-chip-list">
+                <span>裁剪模板</span>
+                <span>智能对象</span>
+                <span>替换图层</span>
+                <span>输出规范</span>
+              </div>
+            </article>
+            <article class="auto-rule-card is-human">
+              <span>机制 4</span>
+              <h3>人工审核机制</h3>
+              <p>裁图完成后审核选图和裁切是否正确；套版完成后审核替换、导出和画面完整性。</p>
+              <strong>关键节点保留设计师判断，避免错误结果直接交付。</strong>
+              <div class="auto-chip-list">
+                <span>裁图审核</span>
+                <span>套版审核</span>
+                <span>异常拦截</span>
+                <span>质量控制</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="auto-closing">
+            自动化套版工作台的价值，不是让工具替代设计师，而是把高重复、强规则、易出错的套版流程标准化，让系统完成批量处理，让设计师负责校色标准、异常判断和最终质量。
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="../app.js"></script>
+  </body>
+</html>

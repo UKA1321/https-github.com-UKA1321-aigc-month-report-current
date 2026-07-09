@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AIGC 业务推进方向｜AIGC 阶段汇报</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <main class="subpage-main direction-page">
+        <section class="subpage-hero direction-hero">
+          <a class="back-link" href="../index.html">← 返回首页</a>
+          <p class="section-eyebrow">02 / 6 月和 7 月要做什么</p>
+          <h1>AIGC 业务推进方向</h1>
+          <p class="workflow-subtitle">围绕业务测试、SOP 沉淀、Agent 搭建和规则框架，验证 AIGC 在设计业务中的落地路径</p>
+          <p>
+            6-7 月会从具体业务场景出发，推进四个方向的测试与梳理：主副图套版自动化测试、新品上新 A+ 页面设计 SOP、Agent 搭建测试和制定规则框架。
+          </p>
+        </section>
+
+        <section class="direction-focus" aria-label="页面核心观点">
+          <span class="workflow-focus-label">核心观点</span>
+          <div>
+            <h2>不是一次性完成完整自动化，而是先验证路径</h2>
+            <p>
+              这一阶段先选择典型业务场景进行验证，同时建立基础规则框架，明确哪些环节可以自动化、哪些环节需要设计师判断、哪些结果可以交付，并为后续 Agent 和资产库建设提供基础。
+            </p>
+          </div>
+        </section>
+
+        <section class="direction-section" id="direction-list">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">01 / 四个推进方向</p>
+              <h2>从标准化提效，到规则体系建设</h2>
+              <p class="section-intro">四个方向分别对应标准化业务提效、非标准化流程沉淀、Agent 自动化能力验证，以及规则与质量体系建设。</p>
+            </div>
+          </div>
+
+          <div class="direction-grid" aria-label="四个推进方向">
+            <article class="direction-card">
+              <div class="direction-card-header">
+                <span class="direction-index">方向一</span>
+                <h3>主副图套版自动化测试</h3>
+              </div>
+              <div class="direction-card-body">
+                <div>
+                  <strong>目标</strong>
+                  <p>验证主副图这类重复性较高、规则相对明确的设计任务，是否可以通过模板、规则和自动化流程减少重复排版工作。</p>
+                </div>
+                <div>
+                  <strong>为什么做</strong>
+                  <p>主副图制作中存在大量重复操作，例如产品图摆放、卖点文案排版、信息模块套用和多尺寸适配，适合作为标准化业务自动化的测试入口。</p>
+                </div>
+                <div>
+                  <strong>重点验证</strong>
+                  <ul>
+                    <li>主副图模板是否可以标准化</li>
+                    <li>产品图和卖点文案是否可以自动匹配</li>
+                    <li>批量套版是否可行</li>
+                    <li>哪些环节必须设计师复核</li>
+                  </ul>
+                </div>
+                <div>
+                  <strong>阶段输出</strong>
+                  <ul class="direction-chip-list">
+                    <li>测试样例</li>
+                    <li>自动化环节判断</li>
+                    <li>人工复核清单</li>
+                    <li>后续优化方向</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="direction-card">
+              <div class="direction-card-header">
+                <span class="direction-index">方向二</span>
+                <h3>新品上新 A+ 页面设计 SOP</h3>
+              </div>
+              <div class="direction-card-body">
+                <div>
+                  <strong>目标</strong>
+                  <p>梳理新品上新时 A+ 页面从产品信息、卖点提炼、素材准备到页面设计交付的标准流程。</p>
+                </div>
+                <div>
+                  <strong>为什么做</strong>
+                  <p>A+ 页面涉及产品卖点、页面结构、素材选择、视觉节奏和品牌表达，不适合完全自动化，更适合建立设计师主导、AI 辅助的 SOP。</p>
+                </div>
+                <div>
+                  <strong>重点验证</strong>
+                  <ul>
+                    <li>新品上新需要哪些输入资料</li>
+                    <li>产品卖点如何提炼</li>
+                    <li>A+ 页面模块如何拆分</li>
+                    <li>哪些环节需要设计师判断</li>
+                  </ul>
+                </div>
+                <div>
+                  <strong>阶段输出</strong>
+                  <ul class="direction-chip-list">
+                    <li>设计流程</li>
+                    <li>输入清单</li>
+                    <li>页面模块拆解</li>
+                    <li>复核节点</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="direction-card">
+              <div class="direction-card-header">
+                <span class="direction-index">方向三</span>
+                <h3>Agent 搭建测试</h3>
+              </div>
+              <div class="direction-card-body">
+                <div>
+                  <strong>目标</strong>
+                  <p>验证 Agent 是否可以作为后续 AIGC 设计自动化的中枢，连接任务拆解、素材调用、Prompt 生成、工作流调用和结果质检。</p>
+                </div>
+                <div>
+                  <strong>为什么做</strong>
+                  <p>当前已有模特换装工作流、Prompt 模板、ComfyUI 工作流等单点能力，后续需要通过 Agent 把它们串联为可调用、可复用的自动化流程。</p>
+                </div>
+                <div>
+                  <strong>重点验证</strong>
+                  <ul>
+                    <li>Agent 需要具备哪些核心功能</li>
+                    <li>哪些业务适合第一阶段测试</li>
+                    <li>如何调用已有工作流和 Skill</li>
+                    <li>如何输出结果并进入人工复核</li>
+                  </ul>
+                </div>
+                <div>
+                  <strong>阶段输出</strong>
+                  <ul class="direction-chip-list">
+                    <li>功能地图</li>
+                    <li>优先场景</li>
+                    <li>Skill 调用逻辑</li>
+                    <li>分阶段计划</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="direction-card is-rules">
+              <div class="direction-card-header">
+                <span class="direction-index">方向四</span>
+                <h3>制定规则框架</h3>
+              </div>
+              <div class="direction-card-body">
+                <div>
+                  <strong>目标</strong>
+                  <p>建立 AIGC 进入设计流程前后的基础规则，明确素材怎么准备、结果怎么验收、资产怎么沉淀、哪些环节需要人工复核。</p>
+                </div>
+                <div>
+                  <strong>为什么做</strong>
+                  <p>如果没有规则，AIGC 容易停留在个人试错阶段。自动化、SOP 和 Agent 调用都需要统一的输入规范、验收标准和资产管理方式作为支撑。</p>
+                </div>
+                <div>
+                  <strong>重点梳理</strong>
+                  <ul>
+                    <li>原始素材规范和质量验收标准</li>
+                    <li>资产库管理规则</li>
+                    <li>Prompt 模板与工作流版本管理</li>
+                    <li>可用和不可用案例标准</li>
+                  </ul>
+                </div>
+                <div>
+                  <strong>阶段输出</strong>
+                  <ul class="direction-chip-list">
+                    <li>素材清单</li>
+                    <li>质检标准</li>
+                    <li>入库规则</li>
+                    <li>复核标准</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="direction-section" id="direction-relation">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">02 / 四个方向之间的关系</p>
+              <h2>四个方向不是独立推进，而是互相支撑</h2>
+              <p class="section-intro">主副图测试解决重复性业务怎么提效，A+ 页面 SOP 解决复杂设计流程怎么标准化，Agent 测试解决工具、流程和资产如何串联，规则框架解决 AI 生成结果如何可控、可复用、可交付。</p>
+            </div>
+          </div>
+
+          <div class="direction-relation" aria-label="四个推进方向关系">
+            <article class="direction-relation-step">
+              <span>01</span>
+              <h3>主副图套版自动化测试</h3>
+              <p>验证标准化业务是否适合自动化</p>
+              <strong>重复性业务提效</strong>
+            </article>
+            <article class="direction-relation-step">
+              <span>02</span>
+              <h3>新品上新 A+ 页面设计 SOP</h3>
+              <p>沉淀非标准化业务的设计流程</p>
+              <strong>复杂流程标准化</strong>
+            </article>
+            <article class="direction-relation-step">
+              <span>03</span>
+              <h3>Agent 搭建测试</h3>
+              <p>连接模板、素材、工作流和质检标准</p>
+              <strong>工具流程资产串联</strong>
+            </article>
+            <article class="direction-relation-step">
+              <span>04</span>
+              <h3>制定规则框架</h3>
+              <p>为自动化、SOP、Agent 和资产库提供统一标准</p>
+              <strong>质量复用交付标准</strong>
+            </article>
+          </div>
+        </section>
+
+        <section class="direction-closing" aria-label="页面底部总结">
+          <p class="section-eyebrow">页面底部总结</p>
+          <h2>先明确验证目标，再建立可复制流程</h2>
+          <p>
+            6-7 月的 AIGC 业务推进不会直接追求完整自动化，而是先选择典型场景进行验证，同时建立基础规则框架。主副图套版代表标准化业务，A+ 页面代表非标准化业务，Agent 搭建代表后续自动化系统能力，规则框架代表质量、复用和交付标准。
+          </p>
+          <div class="direction-scenario-grid" aria-label="三种业务情况">
+            <article class="direction-scenario-card">
+              <span>01</span>
+              <h3>结果标准</h3>
+              <p>Agent 自动化</p>
+            </article>
+            <article class="direction-scenario-card">
+              <span>02</span>
+              <h3>结果不标准但流程标准</h3>
+              <p>SOP + Agent 辅助</p>
+            </article>
+            <article class="direction-scenario-card">
+              <span>03</span>
+              <h3>结果不标准且流程不标准</h3>
+              <p>灵活搭配使用工具</p>
+            </article>
+          </div>
+          <ul class="direction-summary-list" aria-label="后续判断方向">
+            <li>哪些业务适合自动化</li>
+            <li>哪些业务需要设计师与 AI 协同</li>
+            <li>哪些流程需要沉淀成 SOP</li>
+            <li>哪些能力后续可以接入 Agent</li>
+            <li>哪些结果可以进入正式交付</li>
+          </ul>
+          <p>最终目标是让 AIGC 从单点工具使用，逐步进入可复制、可复用、可验收的设计业务流程。</p>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

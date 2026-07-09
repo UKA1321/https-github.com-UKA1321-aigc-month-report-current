@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>模特换装工作流｜AIGC 阶段汇报</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <main class="subpage-main workflow-page">
+        <section class="subpage-hero workflow-hero">
+          <a class="back-link" href="../index.html">← 返回首页</a>
+          <p class="section-eyebrow">01 / 本月做了什么</p>
+          <h1>模特换装工作流</h1>
+          <p class="workflow-subtitle">从 ComfyUI 工作流，到设计师可直接使用的 AI 应用</p>
+          <p>
+            本月已完成模特换装 ComfyUI 工作流，并将其封装成 AI 应用。设计师可以基于模特姿势图、款式图和内衬展示图，完成半自动化换装生成。
+          </p>
+
+          <div class="workflow-status-grid" aria-label="当前进展">
+            <div class="workflow-status-card">
+              <span>已完成</span>
+              <strong>ComfyUI 工作流</strong>
+            </div>
+            <div class="workflow-status-card">
+              <span>已封装</span>
+              <strong>AI 应用</strong>
+            </div>
+            <div class="workflow-status-card">
+              <span>当前能力</span>
+              <strong>设计师可直接使用</strong>
+            </div>
+            <div class="workflow-status-card">
+              <span>阶段状态</span>
+              <strong>半自动化换装</strong>
+            </div>
+            <div class="workflow-status-card is-next">
+              <span>下一步</span>
+              <strong>接入 Agent API</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="workflow-focus" aria-label="页面重点">
+          <span class="workflow-focus-label">核心表达</span>
+          <p>
+            这部分不是单次出图测试，而是未来 Agent 自动化流程中的基础能力。当前 AI 应用已经承担“工具层”的角色，后续可以作为 Agent 的 Skill 被调用。
+          </p>
+        </section>
+
+        <section class="workflow-section" id="usage-flow">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">02 / 工作流使用流程</p>
+              <h2>设计师如何使用</h2>
+              <p class="section-intro">把复杂节点封装成清晰的图片位和运行动作，让设计师专注于素材准备、结果判断和交付质量。</p>
+            </div>
+          </div>
+
+          <div class="workflow-step-grid" aria-label="三步流程">
+            <article class="workflow-step-card">
+              <span class="step-number">Step 1</span>
+              <h3>准备原始图包</h3>
+              <ul class="workflow-chip-list" aria-label="输入内容">
+                <li>模特姿势图</li>
+                <li>款式图</li>
+                <li>内衬展示图</li>
+              </ul>
+              <div class="workflow-input-media" aria-label="输入素材展示">
+                <button class="workflow-image-button" type="button" data-lightbox-src="./assets/model-pose.jpg" data-lightbox-title="模特姿势图" aria-label="放大预览模特姿势图">
+                  <img src="./assets/model-pose.jpg" alt="模特姿势图" loading="lazy" decoding="async" />
+                  <span>模特姿势图</span>
+                </button>
+                <button class="workflow-image-button is-wide" type="button" data-lightbox-src="./assets/style-reference.jpg" data-lightbox-title="款式图" aria-label="放大预览款式图">
+                  <img src="./assets/style-reference.jpg" alt="款式图" loading="lazy" decoding="async" />
+                  <span>款式图</span>
+                </button>
+                <button class="workflow-image-button" type="button" data-lightbox-src="./assets/lining-reference.jpg" data-lightbox-title="内衬展示图" aria-label="放大预览内衬展示图">
+                  <img src="./assets/lining-reference.jpg" alt="内衬展示图" loading="lazy" decoding="async" />
+                  <span>内衬展示图</span>
+                </button>
+              </div>
+              <p>设计师先准备好换装所需的基础素材。模特姿势图用于控制人物姿态，款式图用于提供服装外观，内衬展示图用于补充细节参考。</p>
+            </article>
+
+            <article class="workflow-step-card">
+              <span class="step-number">Step 2</span>
+              <h3>上传到 AI 应用并运行</h3>
+              <ul class="workflow-action-list" aria-label="操作内容">
+                <li>将图片放入对应图片位</li>
+                <li>确认输入素材</li>
+                <li>点击运行</li>
+                <li>等待生成结果</li>
+              </ul>
+              <button class="workflow-image-button workflow-screenshot" type="button" data-lightbox-src="./assets/ai-app-screenshot.jpg" data-lightbox-title="AI 应用截图" aria-label="放大预览 AI 应用截图">
+                <img src="./assets/ai-app-screenshot.jpg" alt="AI 应用截图" loading="lazy" decoding="async" />
+                <span>AI 应用截图</span>
+              </button>
+              <p>相比直接操作 ComfyUI 节点，AI 应用降低了使用门槛。设计师不需要理解复杂节点，只需要按图片位上传素材即可运行。</p>
+            </article>
+
+            <article class="workflow-step-card">
+              <span class="step-number">Step 3</span>
+              <h3>生成结果后进行细节核对</h3>
+              <ul class="workflow-check-list" aria-label="核对内容">
+                <li>服装款式是否正确</li>
+                <li>图案 / 面料是否还原</li>
+                <li>模特姿势是否自然</li>
+                <li>边缘融合是否干净</li>
+                <li>内衬细节是否合理</li>
+                <li>画面是否有明显 AI 瑕疵</li>
+                <li>是否满足后续修图或交付要求</li>
+              </ul>
+              <button class="workflow-image-button workflow-step-result" type="button" data-lightbox-src="./assets/step-3-result.jpg" data-lightbox-title="Step 3 生成结果" aria-label="放大预览 Step 3 生成结果">
+                <img src="./assets/step-3-result.jpg" alt="Step 3 生成结果" loading="lazy" decoding="async" />
+                <span>生成图片截图</span>
+              </button>
+              <p>当前流程已经可以完成初步换装生成，但正式使用前仍需要设计师进行细节复核，尤其是款式、图案、面料和局部瑕疵。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="workflow-section" id="result-showcase">
+          <div class="section-header workflow-split-header">
+            <div>
+              <p class="section-eyebrow">03 / 结果展示区</p>
+              <h2>生成结果展示</h2>
+            </div>
+            <p class="section-intro">当前工作流已经可以基于同一组模特姿势，生成不同款式的模特展示图，为后续批量换款和自动化生产打基础。</p>
+          </div>
+
+          <div class="workflow-result-grid" aria-label="生成结果展示">
+            <article class="workflow-result-card">
+              <button class="workflow-image-button result-image" type="button" data-lightbox-src="./assets/result-01.jpg" data-lightbox-title="结果展示 1" aria-label="放大预览结果展示 1">
+                <img src="./assets/result-01.jpg" alt="结果展示 1" loading="lazy" decoding="async" />
+                <span>结果展示 1</span>
+              </button>
+              <p>原始模特姿势图 / 款式图 / 生成结果 / 细节备注</p>
+            </article>
+            <article class="workflow-result-card">
+              <button class="workflow-image-button result-image" type="button" data-lightbox-src="./assets/result-02.jpg" data-lightbox-title="结果展示 2" aria-label="放大预览结果展示 2">
+                <img src="./assets/result-02.jpg" alt="结果展示 2" loading="lazy" decoding="async" />
+                <span>结果展示 2</span>
+              </button>
+              <p>原始模特姿势图 / 款式图 / 生成结果 / 细节备注</p>
+            </article>
+            <article class="workflow-result-card">
+              <button class="workflow-image-button result-image" type="button" data-lightbox-src="./assets/result-03.jpg" data-lightbox-title="结果展示 3" aria-label="放大预览结果展示 3">
+                <img src="./assets/result-03.jpg" alt="结果展示 3" loading="lazy" decoding="async" />
+                <span>结果展示 3</span>
+              </button>
+              <p>原始模特姿势图 / 款式图 / 生成结果 / 细节备注</p>
+            </article>
+            <article class="workflow-result-card">
+              <button class="workflow-image-button result-image" type="button" data-lightbox-src="./assets/result-04.jpg" data-lightbox-title="结果展示 4" aria-label="放大预览结果展示 4">
+                <img src="./assets/result-04.jpg" alt="结果展示 4" loading="lazy" decoding="async" />
+                <span>结果展示 4</span>
+              </button>
+              <p>原始模特姿势图 / 款式图 / 生成结果 / 细节备注</p>
+            </article>
+            <article class="workflow-result-card">
+              <button class="workflow-image-button result-image" type="button" data-lightbox-src="./assets/result-05.jpg" data-lightbox-title="结果展示 5" aria-label="放大预览结果展示 5">
+                <img src="./assets/result-05.jpg" alt="结果展示 5" loading="lazy" decoding="async" />
+                <span>结果展示 5</span>
+              </button>
+              <p>原始模特姿势图 / 款式图 / 生成结果 / 细节备注</p>
+            </article>
+            <article class="workflow-result-card">
+              <button class="workflow-image-button result-image" type="button" data-lightbox-src="./assets/result-06.jpg" data-lightbox-title="结果展示 6" aria-label="放大预览结果展示 6">
+                <img src="./assets/result-06.jpg" alt="结果展示 6" loading="lazy" decoding="async" />
+                <span>结果展示 6</span>
+              </button>
+              <p>原始模特姿势图 / 款式图 / 生成结果 / 细节备注</p>
+            </article>
+            <article class="workflow-result-card">
+              <button class="workflow-image-button result-image" type="button" data-lightbox-src="./assets/result-07.jpg" data-lightbox-title="结果展示 7" aria-label="放大预览结果展示 7">
+                <img src="./assets/result-07.jpg" alt="结果展示 7" loading="lazy" decoding="async" />
+                <span>结果展示 7</span>
+              </button>
+              <p>原始模特姿势图 / 款式图 / 生成结果 / 细节备注</p>
+            </article>
+            <article class="workflow-result-card">
+              <button class="workflow-image-button result-image" type="button" data-lightbox-src="./assets/result-08.jpg" data-lightbox-title="结果展示 8" aria-label="放大预览结果展示 8">
+                <img src="./assets/result-08.jpg" alt="结果展示 8" loading="lazy" decoding="async" />
+                <span>结果展示 8</span>
+              </button>
+              <p>原始模特姿势图 / 款式图 / 生成结果 / 细节备注</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="workflow-section" id="next-step">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">04 / 阶段价值与下一步</p>
+              <h2>从应用化封装到 Agent 调用</h2>
+              <p class="section-intro">当前页面表达的是一个已完成的基础能力：它先服务设计师半自动化生产，之后会成为自动化系统中的 Skill 工具层。</p>
+            </div>
+          </div>
+
+          <div class="workflow-value-grid">
+            <article class="workflow-value-card">
+              <h3>当前价值</h3>
+              <ul class="workflow-value-list">
+                <li>降低模特素材不足带来的限制</li>
+                <li>减少重复拍摄需求</li>
+                <li>提升不同款式模特展示图生成效率</li>
+                <li>设计师可直接使用，无需操作复杂节点</li>
+                <li>为后续批量换款提供基础流程</li>
+              </ul>
+            </article>
+
+            <article class="workflow-value-card is-business">
+              <h3>业务价值</h3>
+              <p>
+                过去每个款式都需要准备对应模特图。现在只需要拍摄一组基础模特姿势图，就可以基于同款不同细节款式生成多组展示图。
+              </p>
+              <p>这为后续新品展示、A+ 页面、独立站二级页和广告素材补充提供了更高效的素材生产方式。</p>
+            </article>
+          </div>
+
+          <article class="workflow-agent-panel">
+            <div>
+              <span class="workflow-focus-label">Agent 能力拼图</span>
+              <h3>模特换装工作流将作为 Skill 被调用</h3>
+              <p>
+                未来 Agent 将通过组合不同能力模块，完成任务理解、素材整理、Prompt 生成、工作流调用、结果检查等流程。当前模特换装工作流已经完成应用化封装，后续可作为 Agent 调用的能力组件之一。
+              </p>
+            </div>
+            <ol class="workflow-agent-steps" aria-label="下一步计划">
+              <li>将工作流 API 接入 Agent</li>
+              <li>让 Agent 自动识别输入素材</li>
+              <li>自动调用模特换装 Skill</li>
+              <li>批量生成不同款式展示图</li>
+              <li>生成后进入质检 / 人工复核环节</li>
+            </ol>
+          </article>
+        </section>
+
+        <section class="workflow-closing" aria-label="页面总结">
+          <p class="section-eyebrow">页面底部总结</p>
+          <h2>从半自动化应用，到 Agent Skill 工具调用</h2>
+          <p>
+            模特换装工作流目前已经完成 ComfyUI 搭建，并封装成设计师可直接使用的 AI 应用。现阶段设计师只需要准备模特姿势图、款式图和内衬展示图，即可通过 AI 应用生成换装结果，并进行细节核对。
+          </p>
+          <p>下一步将把该工作流通过 API 接入 Agent，使其成为自动化系统中的 Skill 工具调用层。未来每个细节款式只需要拍摄一组基础模特图，就可以实现同款式多款式的批量换款生成。</p>
+        </section>
+      </main>
+    </div>
+    <script src="../app.js"></script>
+  </body>
+</html>

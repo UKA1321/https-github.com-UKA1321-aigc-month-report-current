@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agent 流程编排｜本月 AIGC 阶段汇报</title>
+    <link rel="stylesheet" href="../styles.css?v=agent-automation" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <main class="subpage-main agent-page">
+        <section class="subpage-hero agent-hero">
+          <a class="back-link" href="../index.html#directory">← 返回首页</a>
+          <p class="section-eyebrow">02 / 7、8 月计划</p>
+          <h1>Agent 流程编排</h1>
+          <p class="workflow-subtitle">从单点工具到业务自动化</p>
+          <p>
+            以 Agent 作为流程调度层，将 ComfyUI 工作流、自动套版工作台、PSD 套版、图像编辑和质检规则封装为可调用 Skill，逐步验证设计业务的半自动化执行流程。
+          </p>
+          <div class="hero-tags" aria-label="页面标签">
+            <span class="tag">7、8 月计划</span>
+            <span class="tag">Agent 编排</span>
+            <span class="tag">Skill 调用</span>
+            <span class="tag">人机协作</span>
+          </div>
+        </section>
+
+        <section class="agent-section" id="why">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">01 / 为什么做</p>
+              <h2>单点工具跑通后，下一步是流程自动化</h2>
+              <p class="section-intro">
+                ComfyUI 工作流、自动套版工作台和 A+ 页面 SOP 解决的是局部能力，但完整设计流程仍然依赖人工在多个工具之间切换。
+              </p>
+            </div>
+          </div>
+
+          <div class="agent-card-grid is-three" aria-label="为什么做">
+            <article class="agent-info-card">
+              <span>01</span>
+              <h3>已有工具能力</h3>
+              <p>已在推进 ComfyUI 工作流、自动套版工作台、A+ 页面 SOP 等单点能力。</p>
+              <div class="agent-chip-list">
+                <span>ComfyUI</span>
+                <span>套版工作台</span>
+                <span>A+ SOP</span>
+              </div>
+            </article>
+            <article class="agent-info-card is-warning">
+              <span>02</span>
+              <h3>当前断点</h3>
+              <p>工具之间仍需要人工切换、上传素材、判断结果和继续下一步。</p>
+              <div class="agent-chip-list">
+                <span>人工衔接</span>
+                <span>流程断点</span>
+                <span>重复操作</span>
+              </div>
+            </article>
+            <article class="agent-info-card is-target">
+              <span>03</span>
+              <h3>Agent 目标</h3>
+              <p>让 Agent 理解任务、拆解流程、调用 Skill，并衔接人工审核与最终交付。</p>
+              <div class="agent-chip-list">
+                <span>任务拆解</span>
+                <span>Skill 调用</span>
+                <span>流程编排</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="agent-section" id="compare">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">02 / 工具 vs Agent</p>
+              <h2>Agent 不是又一个工具，而是流程调度层</h2>
+            </div>
+          </div>
+
+          <div class="agent-compare" aria-label="工具模式与 Agent 编排模式对比">
+            <article class="agent-compare-card">
+              <div class="agent-compare-head">
+                <span>单点工具模式</span>
+                <strong>局部效率</strong>
+              </div>
+              <ul>
+                <li>每个工具解决一个局部任务</li>
+                <li>使用者需要知道先用哪个工具</li>
+                <li>工具之间依赖人工切换</li>
+                <li>结果需要人工整理和传递</li>
+                <li>出错后需要人工判断下一步</li>
+              </ul>
+            </article>
+
+            <article class="agent-compare-card is-agent">
+              <div class="agent-compare-head">
+                <span>Agent 编排模式</span>
+                <strong>流程连续性</strong>
+              </div>
+              <ul>
+                <li>用户只提出业务目标</li>
+                <li>Agent 拆解任务步骤</li>
+                <li>Agent 判断调用哪些 Skill</li>
+                <li>关键节点暂停给人工审核</li>
+                <li>最终整理交付物和异常信息</li>
+              </ul>
+            </article>
+          </div>
+
+          <p class="agent-note">单点工具提升的是局部效率，Agent 提升的是流程连续性。</p>
+        </section>
+
+        <section class="agent-section" id="system">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">03 / Agent 在体系中的位置</p>
+              <h2>从业务任务，到 Skill 调用</h2>
+              <p class="section-intro">Agent 要稳定落地，不能只依赖模型能力，还需要标准化的 Skill、素材规则和人工复核标准。</p>
+            </div>
+          </div>
+
+          <div class="agent-layer-stack" aria-label="四层结构图">
+            <article class="agent-layer-card">
+              <span>01 业务任务层</span>
+              <h3>设计师提出真实业务目标</h3>
+              <p>做主副图、批量套版、生成 A+ Demo、追色、换图、质检。</p>
+              <div class="agent-chip-list">
+                <span>业务目标</span>
+                <span>设计任务</span>
+              </div>
+            </article>
+            <article class="agent-layer-card is-core">
+              <span>02 Agent 编排层</span>
+              <h3>理解任务、拆解步骤、判断流程</h3>
+              <p>调用 Skill，并决定是否需要人工确认。</p>
+              <div class="agent-chip-list">
+                <span>任务拆解</span>
+                <span>流程判断</span>
+                <span>调度执行</span>
+              </div>
+            </article>
+            <article class="agent-layer-card">
+              <span>03 Skill 工具层</span>
+              <h3>将现有工具封装成可调用 Skill</h3>
+              <p>裁图、追色、换装、套版、生成、超分、质检。</p>
+              <div class="agent-chip-list">
+                <span>ComfyUI</span>
+                <span>PSD</span>
+                <span>自动化工具</span>
+              </div>
+            </article>
+            <article class="agent-layer-card is-foundation">
+              <span>04 规则资产层</span>
+              <h3>支撑稳定执行的底层规则</h3>
+              <p>素材路径、命名规范、PSD 模板、Prompt 模板、质检标准。</p>
+              <div class="agent-chip-list">
+                <span>素材库</span>
+                <span>模板</span>
+                <span>质检规则</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="agent-section" id="process">
+          <div class="section-header workflow-split-header">
+            <div>
+              <p class="section-eyebrow">04 / 典型流程示例</p>
+              <h2>以主副图自动套版为例：Agent 串联完整链路</h2>
+            </div>
+            <p class="section-intro">Agent 负责流程推进和工具调用，设计师负责关键判断和最终确认。</p>
+          </div>
+
+          <ol class="agent-process" aria-label="主副图自动套版流程">
+            <li class="is-auto">
+              <span>输入</span>
+              <strong>SKU / 款号</strong>
+            </li>
+            <li class="is-auto">
+              <span>Agent</span>
+              <strong>检索原始图包</strong>
+            </li>
+            <li class="is-auto">
+              <span>Skill</span>
+              <strong>调用裁图</strong>
+            </li>
+            <li class="is-human">
+              <span>人工审核</span>
+              <strong>确认裁图结果</strong>
+            </li>
+            <li class="is-auto">
+              <span>Skill</span>
+              <strong>追色 / 图像处理</strong>
+            </li>
+            <li class="is-human">
+              <span>人工审核</span>
+              <strong>确认色彩结果</strong>
+            </li>
+            <li class="is-auto">
+              <span>Skill</span>
+              <strong>调用 PSD 套版</strong>
+            </li>
+            <li class="is-auto">
+              <span>Skill</span>
+              <strong>调用质检</strong>
+            </li>
+            <li class="is-output">
+              <span>输出</span>
+              <strong>图包与异常报告</strong>
+            </li>
+          </ol>
+
+          <div class="agent-legend" aria-label="流程节点说明">
+            <span><i class="legend-dot blue"></i>自动执行节点</span>
+            <span><i class="legend-dot amber"></i>人工审核节点</span>
+            <span><i class="legend-dot green"></i>最终输出节点</span>
+          </div>
+        </section>
+
+        <section class="agent-section agent-final-section" id="validation">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">05 / 下阶段验证重点</p>
+              <h2>先验证能否串起来，再追求完全自动化</h2>
+            </div>
+          </div>
+
+          <div class="agent-card-grid is-four" aria-label="下阶段验证重点">
+            <article class="agent-info-card">
+              <span>01</span>
+              <h3>能否识别任务</h3>
+              <p>验证 Agent 是否能根据设计师输入判断任务类型和所需流程。</p>
+              <div class="agent-chip-list">
+                <span>任务识别</span>
+                <span>流程选择</span>
+              </div>
+            </article>
+            <article class="agent-info-card">
+              <span>02</span>
+              <h3>能否调用 Skill</h3>
+              <p>验证 Agent 是否能调用裁图、ComfyUI、套版、质检等已有工具能力。</p>
+              <div class="agent-chip-list">
+                <span>Skill 调用</span>
+                <span>工具接入</span>
+              </div>
+            </article>
+            <article class="agent-info-card is-warning">
+              <span>03</span>
+              <h3>能否衔接人工审核</h3>
+              <p>在裁图、追色、套版等关键节点暂停，并等待设计师确认后继续。</p>
+              <div class="agent-chip-list">
+                <span>人工复核</span>
+                <span>人机协作</span>
+              </div>
+            </article>
+            <article class="agent-info-card is-target">
+              <span>04</span>
+              <h3>能否输出交付物</h3>
+              <p>最终输出图包、异常报告、审核状态和下一步处理建议。</p>
+              <div class="agent-chip-list">
+                <span>图包输出</span>
+                <span>异常报告</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="agent-closing">
+            Agent 自动化的目标不是取消设计师，而是减少设计师在多个工具之间反复切换和重复操作的时间，让设计师把精力放在判断、审美和交付质量上。
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="../app.js"></script>
+  </body>
+</html>
